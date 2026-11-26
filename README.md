@@ -119,7 +119,7 @@ The project uses the following visualizations:
 
 ### Experimental Results
 
-![Results 1](results-1.png)
+![Results 1](results-1.pngpng)
 
 
 ## 🚀 Applications
