@@ -121,7 +121,6 @@ The project uses the following visualizations:
 
 ![Results 1](results-1.png)
 
-![Results 2](results-2.png)
 
 ## 🚀 Applications
 
